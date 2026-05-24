@@ -33,8 +33,8 @@ users = {
     "liz": "pass123"
 }
 
-username = input("Zadej přihlašovací jméno: ")
-password = input("Zadej heslo: ")
+username = input("username: ")
+password = input("password: ")
 
 print("----------------------------------------")
 if username in users and users[username] == password:
@@ -42,7 +42,7 @@ if username in users and users[username] == password:
     print(f"Welcome to the app, {username}\nWe have {len(TEXTS)} texts to be analyzed.")
 
 else:
-    print("Nejsi registrovaný.")
+    print("unregistered user, terminating the program...")
     exit()
 
 print("----------------------------------------")
